@@ -1,0 +1,12 @@
+{
+  "name": "anti-aislop",
+  "displayName": "Anti-AI-Slop",
+  "version": "0.1.0",
+  "description": "面向程序员的 Anti-AI-Slop 规范与审查工具，消除技术写作、代码注释与 Git/PR 中的黑话、机械直译、模板套话与符号污染。",
+  "repository": "https://github.com/minimAluminiumalism/anti-aislop",
+  "suggestedPrompts": [
+    "按 anti-aislop 规范审查当前文档并列出问题清单",
+    "清洗这篇技术设计文档中的机械直译词、黑话与套路句式",
+    "检查当前分支待提交的 Commit Message 与 PR 描述是否符合规范"
+  ]
+}
